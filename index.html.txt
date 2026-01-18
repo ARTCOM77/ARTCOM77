@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DQ200 Sterowniki – Sprzedaż i naprawa sterowników DSG DQ200</title>
+  <meta name="description" content="Sprzedaż i naprawa sterowników DSG DQ200 (0AM/0CW). Weryfikacja po numerze części i VIN. Wysyłka. Kontakt WhatsApp." />
+  <style>
+    :root{
+      --bg:#0b0d12; --card:#121522; --text:#f2f4f8; --muted:#b9c0d0;
+      --line:#222842; --accent:#ffffff; --btn:#ffffff; --btnText:#0b0d12;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit}
+    .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+    header{padding:56px 0 26px;border-bottom:1px solid var(--line)}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .brand{font-weight:700;letter-spacing:.2px}
+    nav a{margin-left:14px;color:var(--muted);text-decoration:none}
+    nav a:hover{color:var(--text)}
+    .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;padding:28px 0 8px}
+    .h1{font-size:38px;margin:8px 0 10px;line-height:1.15}
+    .lead{color:var(--muted);line-height:1.6;font-size:16px;margin:0 0 16px}
+    .pill{display:inline-block;padding:8px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:13px}
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .btn{display:inline-block;padding:12px 14px;border-radius:12px;text-decoration:none;border:1px solid var(--line)}
+    .btn.primary{background:var(--btn);color:var(--btnText);border-color:var(--btn)}
+    .btn.ghost{color:var(--text)}
+    section{padding:22px 0}
+    .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+    h2{font-size:22px;margin:0 0 12px}
+    h3{font-size:16px;margin:0 0 8px}
+    ul{margin:10px 0 0;padding-left:18px;color:var(--muted);line-height:1.6}
+    p{margin:0;color:var(--muted);line-height:1.6}
+    .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+    .kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+    .kpi b{display:block;font-size:18px;color:var(--text)}
+    .small{font-size:13px;color:var(--muted)}
+    .hr{height:1px;background:var(--line);margin:12px 0}
+    .form{display:grid;gap:10px}
+    input,textarea,select{
+      width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);
+      background:#0f1220;color:var(--text);outline:none
+    }
+    textarea{min-height:110px;resize:vertical}
+    footer{padding:26px 0;border-top:1px solid var(--line);margin-top:10px}
+    .note{color:var(--muted);font-size:12px;line-height:1.55}
+    @media (max-width:860px){ .hero{grid-template-columns:1fr} .h1{font-size:32px} nav{display:none} }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">DQ200 Sterowniki</div>
+      <nav>
+        <a href="#oferta">Oferta</a>
+        <a href="#objawy">Objawy</a>
+        <a href="#jakdziala">Jak działa</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <span class="pill">DSG DQ200 • 0AM / 0CW • sterownik / mechatronika</span>
+        <div class="h1">Sprzedaż i naprawa sterowników DSG DQ200</div>
+        <p class="lead">
+          Dobór po numerze części i VIN. Wysyłka. Szybka weryfikacja dostępności oraz kompatybilności.
+          Jeśli masz błąd, migające PRNDS lub problem z biegami — napisz, sprawdzimy.
+        </p>
+        <div class="cta">
+          <!-- PODMIEŃ NUMER: wa.me/31... -->
+          <a class="btn primary" id="waTop" href="https://wa.me/316XXXXXXXX?text=Witam%2C%20potrzebuj%C4%99%20sterownik%20DSG%20DQ200.%20Wy%C5%9Bl%C4%99%20VIN%20i%20numer%20cz%C4%99%C5%9Bci." target="_blank" rel="noreferrer">WhatsApp – szybka wycena</a>
+          <a class="btn ghost" href="#formularz">Wyślij zapytanie</a>
+        </div>
+
+        <div class="hr"></div>
+
+        <div class="kpis">
+          <div class="kpi"><b>Weryfikacja</b><span class="small">po VIN i numerze sterownika</span></div>
+          <div class="kpi"><b>Wysyłka</b><span class="small">NL / PL / EU (ustalimy)</span></div>
+          <div class="kpi"><b>DQ200</b><span class="small">0AM / 0CW</span></div>
+          <div class="kpi"><b>Kontakt</b><span class="small">WhatsApp / e-mail</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Co przygotować do kontaktu</h3>
+        <ul>
+          <li>VIN auta</li>
+          <li>Numer z mechatroniki / sterownika (jeśli masz)</li>
+          <li>Opis objawów + zdjęcie błędów z diagnostyki</li>
+          <li>Rok auta, silnik, skrzynia (DQ200)</li>
+        </ul>
+        <div class="hr"></div>
+        <p class="small">
+          To pozwala dobrać właściwy sterownik i uniknąć pomyłek kompatybilności.
+        </p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="oferta">
+    <h2>Oferta</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sprzedaż sterowników DQ200</h3>
+        <p>Dostępność i dobór po numerze części oraz VIN. Możliwość sprzedaży sterownika lub kompletnej mechatroniki (w zależności od stanu magazynu).</p>
+        <ul>
+          <li>Dobór kompatybilności</li>
+          <li>Opcje wysyłki</li>
+          <li>Weryfikacja przed wysyłką</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Naprawa / regeneracja sterownika</h3>
+        <p>Diagnoza usterki i naprawa elektroniki (w zależności od przypadku). Opcja wysyłkowa: klient wysyła, my odsyłamy po naprawie.</p>
+        <ul>
+          <li>Ocena opłacalności</li>
+          <li>Test po naprawie</li>
+          <li>Dokumentacja pracy</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Weryfikacja błędów i konsultacja</h3>
+        <p>Jeśli nie wiesz, czy problem leży w sterowniku, mechatronice czy czujnikach — przeanalizujemy błędy i objawy.</p>
+        <ul>
+          <li>Analiza DTC</li>
+          <li>Wskazanie możliwych przyczyn</li>
+          <li>Rekomendacja kolejnych kroków</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="objawy">
+    <h2>Typowe objawy DQ200</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>PRNDS miga / tryb awaryjny</h3>
+        <p>Auto wpada w tryb awaryjny, ograniczona jazda lub brak możliwości wrzucenia biegu.</p>
+      </div>
+      <div class="card">
+        <h3>Brak biegu / szarpanie</h3>
+        <p>Problem z ruszaniem, szarpnięcia, opóźnione załączanie biegów.</p>
+      </div>
+      <div class="card">
+        <h3>Błędy mechatroniki</h3>
+        <p>Stałe lub powracające błędy w sterowniku skrzyni, problemy z czujnikami lub komunikacją.</p>
+      </div>
+      <div class="card">
+        <h3>Park/Neutral – problemy z pozycją</h3>
+        <p>Nie rozpoznaje P/N, blokada uruchomienia lub błędy pozycji wybieraka.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:10px;">
+      Uwaga: Objawy mogą mieć różne przyczyny. Dobór części zawsze robimy po numerach i VIN.
+    </p>
+  </section>
+
+  <section id="jakdziala">
+    <h2>Jak działa zamówienie</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1) Wysyłasz dane</h3>
+        <p>VIN + numer sterownika/mechatroniki (jeśli masz) + zdjęcie błędów.</p>
+      </div>
+      <div class="card">
+        <h3>2) Sprawdzamy kompatybilność</h3>
+        <p>Weryfikujemy dopasowanie i dostępność. Dostajesz informację zwrotną z opcjami.</p>
+      </div>
+      <div class="card">
+        <h3>3) Wysyłka lub naprawa</h3>
+        <p>Ustalamy formę: sprzedaż części, wymiana, albo naprawa wysyłkowa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Czy każdy sterownik DQ200 pasuje?</h3>
+        <p>Nie. Różnią się numerami części, wersjami i kodowaniami. Dlatego potrzebujemy VIN i numer z obudowy.</p>
+      </div>
+      <div class="card">
+        <h3>Czy oferujesz wysyłkę?</h3>
+        <p>Tak. Ustalamy kraj i formę wysyłki indywidualnie.</p>
+      </div>
+      <div class="card">
+        <h3>Czy robisz też diagnozę błędów?</h3>
+        <p>Tak. Jeśli podeślesz DTC (kody błędów) i objawy, wskażemy najbardziej prawdopodobną przyczynę i wariant rozwiązania.</p>
+      </div>
+      <div class="card">
+        <h3>Jak szybko odpowiadasz?</h3>
+        <p>Najlepiej przez WhatsApp. Weryfikacja po numerach jest najszybsza tą drogą.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <div class="grid">
+      <div class="card">
+        <p><b>WhatsApp:</b> +31 6 XXX XXX XX</p>
+        <p><b>E-mail:</b> twojmail@email.com</p>
+        <p><b>Obszar:</b> NL / PL / EU (doprecyzujesz)</p>
+        <div class="hr"></div>
+        <p class="note">
+          Podmień numer WhatsApp i e-mail na swoje dane. Możesz dodać adres firmy, KvK oraz VAT (jeśli chcesz).
+        </p>
+      </div>
+
+      <div class="card" id="formularz">
+        <h3>Formularz zapytania</h3>
+        <p class="small">To jest formularz „do skopiowania” – po kliknięciu wygeneruje wiadomość na WhatsApp.</p>
+
+        <div class="form" style="margin-top:10px;">
+          <input id="vin" placeholder="VIN (opcjonalnie, ale zalecane)" />
+          <input id="pn" placeholder="Numer części / numer sterownika (np. 0AM..., 0CW...)" />
+          <input id="car" placeholder="Auto (marka/model/rok/silnik)" />
+          <textarea id="msg" placeholder="Objawy + błędy (DTC) + dodatkowe info"></textarea>
+          <a class="btn primary" id="waForm" href="#" target="_blank" rel="noreferrer">Wyślij na WhatsApp</a>
+          <div class="note">
+            Jeśli wolisz e-mail: skopiuj treść i wyślij na podany adres.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="small">© <span id="y"></span> DQ200 Sterowniki. Wszelkie prawa zastrzeżone.</div>
+    <div class="note" style="margin-top:8px;">
+      Disclaimer: Materiał informacyjny. Dobór części po numerach i VIN.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // PODMIEŃ NA SWÓJ NUMER (bez spacji), np. 31612345678
+  const WHATSAPP_NUMBER = "316XXXXXXXX";
+
+  function encode(s){ return encodeURIComponent((s||"").trim()); }
+
+  function buildText(){
+    const vin = document.getElementById('vin').value;
+    const pn  = document.getElementById('pn').value;
+    const car = document.getElementById('car').value;
+    const msg = document.getElementById('msg').value;
+
+    return [
+      "Witam, potrzebuję sterownik/naprawę DSG DQ200.",
+      vin ? ("VIN: " + vin) : "",
+      pn  ? ("Numer części: " + pn) : "",
+      car ? ("Auto: " + car) : "",
+      msg ? ("Info/błędy: " + msg) : "",
+      "Proszę o weryfikację kompatybilności i dostępności."
+    ].filter(Boolean).join("\n");
+  }
+
+  function updateLinks(){
+    const text = buildText();
+    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encode(text);
+    document.getElementById('waForm').href = url;
+
+    // Górny przycisk też kieruje na WhatsApp (ogólny tekst)
+    document.getElementById('waTop').href =
+      "https://wa.me/" + WHATSAPP_NUMBER + "?text=" +
+      encode("Witam, potrzebuję sterownik DSG DQ200. Wyślę VIN i numer części.");
+  }
+
+  ["vin","pn","car","msg"].forEach(id=>{
+    document.getElementById(id).addEventListener('input', updateLinks);
+  });
+  updateLinks();
+</script>
+
+</body>
+</html>
